@@ -187,6 +187,11 @@ const APIs: Array<RNTesterModuleInfo> = (
         .default,
     },
     {
+      key: 'NativeAnimatedMountFlashIndex',
+      module: require('../examples/NativeAnimatedMountFlash/NativeAnimatedMountFlashIndex')
+        .default,
+    },
+    {
       key: 'AnExApp',
       module: require('../examples/AnimatedGratuitousApp/AnExApp'),
     },

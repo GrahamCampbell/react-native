@@ -182,6 +182,12 @@ const APIs: Array<RNTesterModuleInfo> = (
         .default,
     },
     {
+      key: 'NativeAnimatedMountFlashIndex',
+      category: 'UI',
+      module: require('../examples/NativeAnimatedMountFlash/NativeAnimatedMountFlashIndex')
+        .default,
+    },
+    {
       key: 'Animation - GratuitousAnimation',
       category: 'UI',
       module: require('../examples/AnimatedGratuitousApp/AnExApp'),
